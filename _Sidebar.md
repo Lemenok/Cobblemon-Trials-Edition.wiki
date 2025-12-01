@@ -1,9 +1,9 @@
 - **Documentation**
-  - [Overview](Overview)
-  - [Spawner](Documentation/Spawner)
-  - [Replacement](Documentation/Replacement)
+  - [Summary](Summary)
+  - [Spawner](Spawner)
+  - [Replacement](Replacement)
 - **Datapacks**
-  - [Overview](Datapacks/Overview)
-  - [Structures](Datapacks/Structures)
-  - [Pokemon](Datapacks/Pokemon)
-  - [LootTables](Datapacks/LootTables)
+  - [Overview](Overview)
+  - [Structures](Structures)
+  - [Pokemon](Pokemon)
+  - [LootTables](LootTables)
