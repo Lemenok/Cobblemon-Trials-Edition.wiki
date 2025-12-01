@@ -1,0 +1,5 @@
+- **Guides**
+  - [Install](Guides/Install)
+  - [Configuration](Guides/Configuration)
+- **Reference**
+  - [API](Reference/API)
