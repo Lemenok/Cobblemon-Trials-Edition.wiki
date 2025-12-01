@@ -18,4 +18,11 @@ Contains custom loot table JSON files that will be referenced by the structure f
 Contains the JSON files for Structures that contains both the Spawner information and Pokemon Information.
 
 ***
+Files
+=======
+
 The Cobblemon Trial Spawners have 2 json files that can be used. One is a Structure file, which includes information about the Structure, the Spawner, and the Pokemon inside of the Spawner. The Second file is a Loot Table file, which is optional if you intended the Cobblemon Trial Spawner to replace a Minecraft Trial Spawner and keep the same loot tables.
+
+File names do not actually matter but naming following the mod and the structure is suggested if only for readability.
+
+For more information on how these files are read and work checkout the Documentation.
