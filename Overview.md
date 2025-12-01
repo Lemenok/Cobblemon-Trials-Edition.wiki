@@ -8,14 +8,14 @@ For a Datapack, the folder structure is as follows:
 
 <img width="375" height="458" alt="datapack_structure" src="https://github.com/user-attachments/assets/7982e127-d55f-45fd-a8c3-e166d5e77472" />
 
-### features
-Contains the Monster Room JSON information. If you wish to change or disable monster room spawners being replaced, you will want to edit the file in here. **Note: It is not recommended to add any files to this folder at this time. So you don't need to include this folder if you don't want to.**
+>### features
+>Contains the Monster Room JSON information. If you wish to change or disable monster room spawners being replaced, you will want to edit the file in >here. **Note: It is not recommended to add any files to this folder at this time. So you don't need to include this folder if you don't want to.**
 
-### loot_table
-Contains custom loot table JSON files that will be referenced by the structure file associated with them. These follow the standard format for minecraft loot tables.
+>### loot_table
+>Contains custom loot table JSON files that will be referenced by the structure file associated with them. These follow the standard format for minecraft >loot tables.
 
-### structures
-Contains the JSON files for Structures that contains both the Spawner information and Pokemon Information.
+>### structures
+>Contains the JSON files for Structures that contains both the Spawner information and Pokemon Information.
 
 ***
 Files
