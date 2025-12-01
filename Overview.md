@@ -1,1 +1,21 @@
-test
+Overview
+=======
+The idea for this structure is to allow modpack makers and players to modify and add any structure they like to the pool with their own custom loot tables. Spawner replacement can essentially be filtered by Structure, Spawner Type, and Entity in the original spawner.
+
+Im sure there may be better ways to do this structure, but I felt that this allowed the most customization with the least amount of files and classes.
+
+For a Datapack, the folder structure is as follows:
+
+<img width="375" height="458" alt="datapack_structure" src="https://github.com/user-attachments/assets/7982e127-d55f-45fd-a8c3-e166d5e77472" />
+
+### features
+Contains the Monster Room JSON information. If you wish to change or disable monster room spawners being replaced, you will want to edit the file in here. **Note: It is not recommended to add any files to this folder at this time. So you don't need to include this folder if you don't want to.**
+
+### loot_table
+Contains custom loot table JSON files that will be referenced by the structure file associated with them. These follow the standard format for minecraft loot tables.
+
+### structures
+Contains the JSON files for Structures that contains both the Spawner information and Pokemon Information.
+
+***
+The Cobblemon Trial Spawners have 2 json files that can be used. One is a Structure file, which includes information about the Structure, the Spawner, and the Pokemon inside of the Spawner. The Second file is a Loot Table file, which is optional if you intended the Cobblemon Trial Spawner to replace a Minecraft Trial Spawner and keep the same loot tables.
