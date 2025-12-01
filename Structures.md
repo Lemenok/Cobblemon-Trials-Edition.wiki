@@ -99,18 +99,16 @@ Structure files are the main files of the configuration. They contain the Struct
 
 ### Here is a detailed breakdown of each field and what they do in the json file:
 ***
-> ### structureId (Required)
->
+>### structureId (Required)
 >- The full id of the structure that the spawners will be replaced.
 >  - Examples: (minecraft:stronghold, nova_structures:trident_trial_monument)
 
-> ### spawnerProperties (Required)
->
+>### spawnerProperties (Required)
 >- An array of spawner properties. Each spawner property contains all of the information for a spawner replacement.
 >
 
 > ### blockEntityTypesToReplace (Required)
->- The ids of either the Mob Spawner or Trial Spawner that you want to replace with these settings in the structure, since it is an array you can list >both. 
+>- The ids of either the Mob Spawner or Trial Spawner that you want to replace with these settings in the structure, since it is an array you can list both. 
 >- **Note: It cannot be any other id then the following as of right now:**
 >- **minecraft:mob_spawner**
 >- **minecraft:trial_spawner**
