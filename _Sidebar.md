@@ -1,5 +1,5 @@
 - **Documentation**
-  - [Overview](Documentation/Overview)
+  - [Overview](Overview)
   - [Spawner](Documentation/Spawner)
   - [Replacement](Documentation/Replacement)
 - **Datapacks**
