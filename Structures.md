@@ -143,11 +143,17 @@ Structure files are the main files of the configuration. They contain the Struct
 
 >### lootTables - _list of lootTables_ - (Required)
 >- The List of loot tables that the Cobblemon Trial Spawner will dispense from when a trial is completed.
->- ***Note: If replacing a Minecraft Trial Spawner, leaving this empty will have the Cobblemon Trial Spawner inherit the loot tables.***
+>- ***Notes:***
+>  - ***If replacing a Minecraft Trial Spawner, leaving this empty will have the Cobblemon Trial Spawner inherit the loot tables.***
+>  - ***You can use any Loot Table, including Minecraft Loot Tables or other Modded Tables.***
+>  - ***If you create your own Loot table in the "loot_table" folder, it will need the cobblemontrialsedition location. "cobblemontrialsedition:fortress"***
 
 >### ominousLootTables - _list of lootTables_ - (Required)
 >- The List of loot tables that the Cobblemon Trial Spawner will dispense when it is Ominous.
->- ***Note: If replacing a Minecraft Trial Spawner, leaving this empty will have the Cobblemon Trial Spawner inherit the loot tables.***
+>- ***Notes:***
+>  - ***If replacing a Minecraft Trial Spawner, leaving this empty will have the Cobblemon Trial Spawner inherit the loot tables.***
+>  - ***You can use any Loot Table, including Minecraft Loot Tables or other Modded Tables.***
+>  - ***If you create your own Loot table in the "loot_table" folder, it will need the cobblemontrialsedition location. "cobblemontrialsedition:fortress"***
 
 >### ominousSpawnerAttacksEnabled - _boolean_ - (Optional) - Default: false
 >- This will determine if the Spawner is Ominous, Splash potions will be ejected at players and pokemon during the duration of the trial.
