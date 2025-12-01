@@ -1,0 +1,1 @@
+How to create files and datapacks for this mod.
