@@ -1,1 +1,0 @@
-An Explanation of the Mod from a development perspective.
