@@ -1,7 +1,7 @@
 - **Documentation**
   - [Overview](Documentation/Overview)
   - [Spawner](Documentation/Spawner)
-  - [Block Replacement](Documentation/Block Replacement)
+  - [Replacement](Documentation/Replacement)
 - **Datapacks**
   - [Overview](Datapacks/Overview)
   - [Structures](Datapacks/Structures)
