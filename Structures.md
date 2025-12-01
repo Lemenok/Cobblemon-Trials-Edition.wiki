@@ -114,8 +114,8 @@ Structure files are the main files of the configuration. They contain the Struct
 >- **minecraft:trial_spawner**
 
 >### mobEntitiesInSpawnerToReplace (Required)
->- The ids of the mobs that exist in the spawner in the structure that you want to replace. This is a list, so if you want to replace multiple spawners >that have different mobs in them with the same type of Cobblemon Trial Spawner, you can list them.
->  - Example: if you want to replace a Mob Spawner that spawns blazes, you want to use the id of the blaze, minecraft:blaze
+>- The ids of the mobs that exist in the spawner in the structure that you want to replace. This is a list, so if you want to replace multiple spawners that have different mobs in them with the same type of Cobblemon Trial Spawner, you can list them.
+>  - Example: if you want to replace a Mob Spawner that spawns blazes, you want to use the id of the blaze, "minecraft:blaze"
 
 >### ticksBetweenSpawnAttempts (Optional) - Default: 40
 >- The number of ticks the Cobblemon Trial Spawner will wait before attempting to spawn another pokemon.
