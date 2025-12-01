@@ -99,66 +99,66 @@ Structure files are the main files of the configuration. They contain the Struct
 
 ### Here is a detailed breakdown of each field and what they do in the json file:
 ***
->### structureId (Required)
+>### structureId - _string_ - (Required)
 >- The full id of the structure that the spawners will be replaced.
 >  - Examples: (minecraft:stronghold, nova_structures:trident_trial_monument)
 
->### spawnerProperties (Required)
+>### spawnerProperties - _list of spawnerProperties_ - (Required)
 >- An array of spawner properties. Each spawner property contains all of the information for a spawner replacement.
 >
 
-> ### blockEntityTypesToReplace (Required)
+> ### blockEntityTypesToReplace - _list of strings_ - (Required)
 >- The ids of either the Mob Spawner or Trial Spawner that you want to replace with these settings in the structure, since it is an array you can list both. 
 >- **Note: It cannot be any other id then the following as of right now:**
 >- **minecraft:mob_spawner**
 >- **minecraft:trial_spawner**
 
->### mobEntitiesInSpawnerToReplace (Required)
+>### mobEntitiesInSpawnerToReplace - _list of strings_ - (Required)
 >- The ids of the mobs that exist in the spawner in the structure that you want to replace. This is a list, so if you want to replace multiple spawners that have different mobs in them with the same type of Cobblemon Trial Spawner, you can list them.
 >  - Example: if you want to replace a Mob Spawner that spawns blazes, you want to use the id of the blaze, "minecraft:blaze"
 
->### ticksBetweenSpawnAttempts (Optional) - Default: 40
+>### ticksBetweenSpawnAttempts - _int_ - (Optional) - Default: 40
 >- The number of ticks the Cobblemon Trial Spawner will wait before attempting to spawn another pokemon.
 
->### spawnerCooldown (Optional) - Default: 36000
+>### spawnerCooldown - _int_ - (Optional) - Default: 36000
 >- The number of ticks the Cobblemon Trial Spawner waits after a trial is finished before being ready to spawn again.
 
->### playerDetectionRange (Optional) - Default: 14
+>### playerDetectionRange - _int_ - (Optional) - Default: 14
 >- The number of blocks that the Cobblemon Trial Spawner will check for a player to activate and start spawning.
 
->### spawnRange (Optional) - Default: 4
+>### spawnRange - _int_ - (Optional) - Default: 4
 >- The number of blocks the Cobblemon Trial Spawner will check to spawn a Pokemon.
 
->### maximumNumberOfSimultaneousPokemon (Optional) - Default: 2
+>### maximumNumberOfSimultaneousPokemon - _int_ - (Optional) - Default: 2
 >- The maximum number of pokemon the Cobblemon Trial Spawner will allow spawned at the same time.
 
->### maximumNumberOfSimultaneousPokemonAddedPerPlayer (Optional) - Default: 1
+>### maximumNumberOfSimultaneousPokemonAddedPerPlayer - _int_ - (Optional) - Default: 1
 >- The amount each additional player will add to the maximum limit the Cobblemon Trial Spawner will allow spawned at the same time.
 
->### totalNumberOfPokemonPerTrial (Optional) - Default: 6
+>### totalNumberOfPokemonPerTrial - _int_ - (Optional) - Default: 4
 >- The total amount of Pokemon spawned by the Cobblemon Trial Spawner before the trial ends and loot is dispensed.
 
->### totalNumberOfPokemonPerTrialAddedPerPlayer (Optional) - Default: 1
+>### totalNumberOfPokemonPerTrialAddedPerPlayer - _int_ - (Optional) - Default: 1
 >- The amount each additional player will add to the total number of Pokemon the Cobblemon Trial Spawner will spawn per trial.
 
->### lootTables (Required)
+>### lootTables - _list of lootTables_ - (Required)
 >- The List of loot tables that the Cobblemon Trial Spawner will dispense from when a trial is completed.
 >- ***Note: If replacing a Minecraft Trial Spawner, leaving this empty will have the Cobblemon Trial Spawner inherit the loot tables.***
 
->### ominousLootTables (Required)
+>### ominousLootTables - _list of lootTables_ - (Required)
 >- The List of loot tables that the Cobblemon Trial Spawner will dispense when it is Ominous.
 >- ***Note: If replacing a Minecraft Trial Spawner, leaving this empty will have the Cobblemon Trial Spawner inherit the loot tables.***
 
->### ominousSpawnerAttacksEnabled (Optional) - Default: false
+>### ominousSpawnerAttacksEnabled - _boolean_ - (Optional) - Default: false
 >- This will determine if the Spawner is Ominous, Splash potions will be ejected at players and pokemon during the duration of the trial.
 
->### doPokemonSpawnedGlow (Optional) - Default: true
+>### doPokemonSpawnedGlow - _boolean_ - (Optional) - Default: true
 >- This determines if Spawned Pokemon from Cobblemon Trial Spawners are glowing.
 
->### listOfPokemonToSpawn (Required)
+>### listOfPokemonToSpawn - _list of pokemonProperties_ - (Required)
 >- This is a list of Pokemon that will be spawned by the Cobblemon Trial Spawner
 >- Please see the Pokemon Page for a more detailed breakdown.
 
->### listOfOminousPokemonToSpawn (Required)
+>### listOfOminousPokemonToSpawn - _list of pokemonProperties_ - (Required)
 >- This is a list of Pokemon that will be spawned by the Cobblemon Trial Spawner when it is Ominous.
 >- Please see the Pokemon Page for a more detailed breakdown.
