@@ -1,1 +1,0 @@
-Details about the Structure.json files.
