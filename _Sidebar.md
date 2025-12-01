@@ -1,5 +1,9 @@
-- **Guides**
-  - [Install](Guides/Install)
-  - [Configuration](Guides/Configuration)
-- **Reference**
-  - [API](Reference/API)
+- **Documentation**
+  - [Overview](Documentation/Overview)
+  - [Spawner](Documentation/Spawner)
+  - [Block Replacement](Documentation/Block Replacement)
+- **Datapacks**
+  - [Overview](Datapacks/Overview)
+  - [Structures](Datapacks/Structures)
+  - [Pokemon](Datapacks/Pokemon)
+  - [LootTables](Datapacks/LootTables)
