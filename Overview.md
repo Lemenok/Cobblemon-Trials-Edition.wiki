@@ -3,8 +3,8 @@ Overview
 The idea for this structure is to allow modpack makers and players to modify and add any structure they like to the pool with their own custom loot tables. Spawner replacement can essentially be filtered by Structure, Spawner Type, and Entity in the original spawner.
 
 You can download a default datapack to modify from these links:
-Modrinth: https://modrinth.com/datapack/cobblemon-trials-edition-default-datapack
-Curseforge: https://www.curseforge.com/minecraft/data-packs/cobblemon-trials-edition-default-datapack
+- Modrinth: https://modrinth.com/datapack/cobblemon-trials-edition-default-datapack
+- Curseforge: https://www.curseforge.com/minecraft/data-packs/cobblemon-trials-edition-default-datapack
 
 Im sure there may be better ways to do this structure, but I felt that this allowed the most customization with the least amount of files and classes.
 
