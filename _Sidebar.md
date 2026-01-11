@@ -4,7 +4,7 @@
   - [Replacement](Replacement)
 - **Datapacks**
   - [Overview](Overview)
-  - [Your First Structure](YourFirstStructure)
+  - [YourFirstStructure](YourFirstStructure)
   - [Structures](Structures)
   - [Pokemon](Pokemon)
   - [LootTables](LootTables)
