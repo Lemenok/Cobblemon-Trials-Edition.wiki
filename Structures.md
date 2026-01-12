@@ -19,7 +19,7 @@ Structure files are the main files of the configuration. They contain the Struct
       "spawnRange": 4,
       "maximumNumberOfSimultaneousPokemon": 2,
       "maximumNumberOfSimultaneousPokemonAddedPerPlayer": 1,
-      "totalNumberOfPokemonPerTrial": 6,
+      "totalNumberOfPokemonPerTrial": 4,
       "totalNumberOfPokemonPerTrialAddedPerPlayer": 1,
       "lootTables": ["cobblemontrialsedition:fortress"],
       "ominousLootTables": ["cobblemontrialsedition:ominous-fortress"],
@@ -82,13 +82,13 @@ Structure files are the main files of the configuration. They contain the Struct
       "listOfPokemonToSpawn": [{
           "species": "charcadet",
           "weight": 80,
-          "level": 20,
+          "level": 20
         }],
       "listOfOminousPokemonToSpawn": [
         {
           "species": "armarouge",
           "weight": 20,
-          "level": 40,
+          "level": 40
         }]
     }
   ]
