@@ -10,10 +10,13 @@ Im sure there may be better ways to do this structure, but I felt that this allo
 
 For a Datapack, the folder structure is as follows:
 
-<img width="375" height="458" alt="datapack_structure" src="https://github.com/user-attachments/assets/7982e127-d55f-45fd-a8c3-e166d5e77472" />
+<img width="490" height="568" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/665a0ed1-4f3b-44f0-8f76-be18eaa0faff" />
+
+>### defaults
+>Contains the default-spawners JSON information for ****Structures****. If you wish to change spawners being swapped for features in your world, you will want to edit the file in >here. **Note: It is not recommended to add any files to this folder at this time. So you don't need to include this folder if you don't want to.**
 
 >### features
->Contains the Monster Room JSON information. If you wish to change or disable monster room spawners being replaced, you will want to edit the file in >here. **Note: It is not recommended to add any files to this folder at this time. So you don't need to include this folder if you don't want to.**
+>Contains the default-spawners JSON information for ****Features****. If you wish to change spawners being swapped for features in your world, you will want to edit the file in >here. **Note: It is not recommended to add any files to this folder at this time. So you don't need to include this folder if you don't want to.**
 
 >### loot_table
 >Contains custom loot table JSON files that will be referenced by the structure file associated with them. These follow the standard format for minecraft >loot tables.
