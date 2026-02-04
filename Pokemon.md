@@ -100,3 +100,6 @@ Keep in mind that "Random" also only applies to the Spawner, not the Pokemon wit
 
 >### mustBeDefeatedInBattle - _boolean_ - (Optional) - Default: true
 >- If the Pokemon spawned can be damaged with weapons outside of battle.
+
+>### isAggressive - _boolean_ - (Optional) - Default: true
+>- If the Pokemon spawned will be aggressive if Fight or Flight is installed.
