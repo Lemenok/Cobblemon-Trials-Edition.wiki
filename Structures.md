@@ -101,7 +101,7 @@ Structure files are the main files of the configuration. They contain the Struct
 ***
 >### structureId - _holderset(list or tags of ResourceLocations)_ - (Required)
 >- The full id of the structure that the spawners will be replaced.
->  - Examples: "minecraft:stronghold", ["nova_structures:trident_trial_monument, minecraft:stronghold"]["#nova_structures:shrines"])
+>  - Examples: "minecraft:stronghold", ["nova_structures:trident_trial_monument", "minecraft:stronghold"]["#nova_structures:shrines"])
 
 >### spawnerProperties - _list of spawnerProperties_ - (Required)
 >- An array of spawner properties. Each spawner property contains all of the information for a spawner replacement.
