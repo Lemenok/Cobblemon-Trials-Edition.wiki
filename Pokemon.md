@@ -98,7 +98,7 @@ Keep in mind that "Random" also only applies to the Spawner, not the Pokemon wit
 >### isUncatchable - _boolean_ - (Required) - Default: true
 >- If the Pokemon spawned can be catchable or not.
 
->### mustBeDefeatedInBattle - _boolean_ - (Optional) - Default: true
+>### mustBeDefeatedInBattle - _boolean_ - (Optional) - Default: false
 >- If the Pokemon spawned can be damaged with weapons outside of battle.
 
 >### isAggressive - _boolean_ - (Optional) - Default: true
