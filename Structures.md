@@ -112,10 +112,13 @@ Structure files are the main files of the configuration. They contain the Struct
 >- **Note: It cannot be any other id then the following as of right now:**
 >- **minecraft:mob_spawner**
 >- **minecraft:trial_spawner**
+>- **minecraft:sculk_shrieker**
 
 >### mobEntitiesInSpawnerToReplace - _list of strings_ - (Required)
 >- The ids of the mobs that exist in the spawner in the structure that you want to replace. This is a list, so if you want to replace multiple spawners that have different mobs in them with the same type of Cobblemon Trial Spawner, you can list them.
 >  - Example: if you want to replace a Mob Spawner that spawns blazes, you want to use the id of the blaze, "minecraft:blaze"
+>- **Note: If you are replacing Sculk Shriekers it needs to be the following:**
+>- **minecraft:warden**
 
 >### ticksBetweenSpawnAttempts - _int_ - (Optional) - Default: 40
 >- The number of ticks the Cobblemon Trial Spawner will wait before attempting to spawn another pokemon.
