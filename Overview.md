@@ -10,7 +10,7 @@ Im sure there may be better ways to do this structure, but I felt that this allo
 
 For a Datapack, the folder structure is as follows:
 
-<img width="490" height="568" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/665a0ed1-4f3b-44f0-8f76-be18eaa0faff" />
+<img width="492" height="477" alt="v1" src="https://github.com/user-attachments/assets/a47f1ccd-1ddd-4627-80c5-b4812448d51a" />
 
 >### defaults
 >Contains the default-spawners JSON information for ****Structures****. If you wish to change spawners being swapped for features in your world, you will want to edit the file in >here. **Note: It is not recommended to add any files to this folder at this time. So you don't need to include this folder if you don't want to.**
