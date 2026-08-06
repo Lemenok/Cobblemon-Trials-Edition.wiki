@@ -9,4 +9,4 @@
   - [Creating a Structure File](File2)
   - [Structures](Structures2)
   - [Pokemon](Pokemon2)
-  - [LootTables](LootTables2)
+  - [LootTables](LootTables)
