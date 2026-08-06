@@ -120,7 +120,7 @@ Structure files are the main files of the configuration. They contain the Struct
 
 >### uniqueReplacementBlocks- _map of Resourcelocation, ResourceLocation- (Required)
 >- A Mappable list of Resourcelocations used to map any block to any type of entity to be replaced with a configuration.
->  - Examples: "minecraft:sculk_shrieker": "minecraft:skeleton", "minecraft:gold_block": "minecraft:zombie") *See [Sculk_Patch](https://github.com/Lemenok/Cobblemon-Trials-Edition/blob/main/common/src/main/resources/data/cobblemontrialsedition/cobblemontrialsedition/structures/minecraft-sculk_patch.json) json file for more info.*
+>  - Examples: "minecraft:sculk_shrieker": "minecraft:skeleton", "minecraft:gold_block": "minecraft:zombie") *See [Sculk_Patch](https://github.com/Lemenok/Cobblemon-Trials-Edition/blob/main/common/src/main/resources/data/cobblemontrialsedition/cobblemontrialsedition/structures/minecraft-sculk_patch.json) json file for an example.*
 
 >### spawnerProperties - _list of spawnerProperties_ - (Required)
 >- An array of spawner properties. Each spawner property contains all of the information for a spawner replacement.
