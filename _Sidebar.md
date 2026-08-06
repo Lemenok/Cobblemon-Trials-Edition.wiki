@@ -5,8 +5,8 @@
   - [Pokemon](Pokemon)
   - [LootTables](LootTables)
 - **Datapacks v2.0+**
-  - [Overview](Overview)
-  - [Creating a Structure File](File)
-  - [Structures](Structures)
-  - [Pokemon](Pokemon)
-  - [LootTables](LootTables)
+  - [Overview](Overview2)
+  - [Creating a Structure File](File2)
+  - [Structures](Structures2)
+  - [Pokemon](Pokemon2)
+  - [LootTables](LootTables2)
