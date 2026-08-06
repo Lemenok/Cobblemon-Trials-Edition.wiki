@@ -81,6 +81,7 @@ Keep in mind that "Random" also only applies to the Spawner, not the Pokemon wit
 
 >### aspects - _list of strings_ - (Optional) - Default: empty
 >- If the Pokemon spawned will have unique aspects to it. Typically used for quests or other integrations.
+>- Examples: "mini-boss", "netherfortress", "anything really."
 
 >### SpawnablePokemonStats - _object_ - (Optional) - Default: (all defaults listed below)
 >- See Below.
