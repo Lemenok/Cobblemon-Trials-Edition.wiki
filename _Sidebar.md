@@ -1,8 +1,10 @@
-- **Documentation**
-  - [Summary](Summary)
-  - [Spawner](Spawner)
-  - [Replacement](Replacement)
-- **Datapacks**
+- **Datapacks v1.0+**
+  - [Overview](Overview)
+  - [Creating a Structure File](File)
+  - [Structures](Structures)
+  - [Pokemon](Pokemon)
+  - [LootTables](LootTables)
+- **Datapacks v2.0+**
   - [Overview](Overview)
   - [Creating a Structure File](File)
   - [Structures](Structures)
