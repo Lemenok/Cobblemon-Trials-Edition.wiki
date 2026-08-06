@@ -118,7 +118,7 @@ Structure files are the main files of the configuration. They contain the Struct
 >- The full id of the structure that the spawners will be replaced.
 >  - Examples: "minecraft:stronghold", ["nova_structures:trident_trial_monument", "minecraft:stronghold"]["#nova_structures:shrines"])
 
->### uniqueReplacementBlocks- _map of Resourcelocation, ResourceLocation- (Required)
+>### uniqueReplacementBlocks- _map of Resourcelocation, ResourceLocation- (Optional)
 >- A Mappable list of Resourcelocations used to map any block to any type of entity to be replaced with a configuration.
 >  - Examples: "minecraft:sculk_shrieker": "minecraft:skeleton", "minecraft:gold_block": "minecraft:zombie") *See [Sculk_Patch](https://github.com/Lemenok/Cobblemon-Trials-Edition/blob/main/common/src/main/resources/data/cobblemontrialsedition/cobblemontrialsedition/structures/minecraft-sculk_patch.json) json file for an example.*
 
