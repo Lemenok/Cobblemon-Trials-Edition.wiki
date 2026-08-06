@@ -6,17 +6,15 @@ You can download a default datapack to modify from these links:
 - Modrinth: https://modrinth.com/datapack/cobblemon-trials-edition-default-datapack
 - Curseforge: https://www.curseforge.com/minecraft/data-packs/cobblemon-trials-edition-default-datapack
 
-Im sure there may be better ways to do this structure, but I felt that this allowed the most customization with the least amount of files and classes.
+### Changes in the v2.0 structures are as follows:
+- Removed the "Features" folder and the file within, as features are now rolled into the "structures" folder.
 
 For a Datapack, the folder structure is as follows:
 
-<img width="492" height="477" alt="v1" src="https://github.com/user-attachments/assets/a47f1ccd-1ddd-4627-80c5-b4812448d51a" />
+<img width="352" height="477" alt="v2" src="https://github.com/user-attachments/assets/cde52ed0-46e7-4a1f-9bd9-6ab722b6f1ed" />
 
 >### defaults
 >Contains the default-spawners JSON information for ****Structures****. If you wish to change spawners being swapped for features in your world, you will want to edit the file in >here. **Note: It is not recommended to add any files to this folder at this time. So you don't need to include this folder if you don't want to.**
-
->### features
->Contains the default-spawners JSON information for ****Features****. If you wish to change spawners being swapped for features in your world, you will want to edit the file in >here. **Note: It is not recommended to add any files to this folder at this time. So you don't need to include this folder if you don't want to.**
 
 >### loot_table
 >Contains custom loot table JSON files that will be referenced by the structure file associated with them. These follow the standard format for minecraft >loot tables.
