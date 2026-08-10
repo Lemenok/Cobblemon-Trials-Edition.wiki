@@ -1,8 +1,9 @@
-### Changes in the v2.0 structures are as follows:
+### Changes in the v2.0+ structures are as follows:
 - Added a new Optional Sub record called "SpawnablePokemonStats" since "SpawnablePokemonProperties" has a limit of 16.
 - Moved form, level gender, nature, defaultEVs, defaultIVs, ability, dynaMaxLevel, TeraType, and isShiny to "SpawnablePokemonStats".
 - Added moves and HeldItem to "SpawnablePokemonStats".
-- Added aspects to "SpawnablePokemonProperties".
+- Added aspects and isAlwaysAlpha to "SpawnablePokemonProperties".
+- form is now a List of Strings, not just a string.
 - Level is now listed as "Optional" and will default to level 25 if not set.
 - Weight is now listed as "Optional" and will default to 10 if not set.
 
