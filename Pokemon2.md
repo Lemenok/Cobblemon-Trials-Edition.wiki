@@ -24,9 +24,10 @@ Keep in mind that "Random" also only applies to the Spawner, not the Pokemon wit
           "isUncatchable": true,
           "mustBeDefeatedInBattle": true,
           "isAggressive": false,
+          "isAlwaysAlpha": false,
           "aspects": "mini-boss",
           "spawnablePokemonStats": {
-               "form": "normal",
+               "form": ["normal"],
                "level": 20,
                "gender": "male",
                "nature": "adamant",
@@ -78,6 +79,9 @@ Keep in mind that "Random" also only applies to the Spawner, not the Pokemon wit
 
 >### isAggressive - _boolean_ - (Optional) - Default: true
 >- If the Pokemon spawned will be aggressive if Fight or Flight is installed.
+
+>### isAlwaysAlpha - _boolean_ - (Optional) - Default: true
+>- If the Pokemon spawned will always be an Alpha Pokemon (Only supported for Cobblemon 1.8).
 
 >### aspects - _list of strings_ - (Optional) - Default: empty
 >- If the Pokemon spawned will have unique aspects to it. Typically used for quests or other integrations.
