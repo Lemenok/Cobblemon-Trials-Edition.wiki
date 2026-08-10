@@ -91,9 +91,9 @@ Keep in mind that "Random" also only applies to the Spawner, not the Pokemon wit
 
 ### Here is a detailed breakdown of each field for SpawnablePokemonStats and what they do in the json:
 ***
-> ### form - _strings_ - (Optional) - Default: "normal"
->- The form of the Pokemon, this is used to set a Pokemon to a regional variant, mega, or gmax form.
->- Examples: "normal", "alolan", "mega", "gmax"
+> ### form - _list of strings_ - (Optional) - Default: ""
+>- The list of forms for the Pokemon, this is used to set a Pokemon to a regional variant, mega, or gmax form.
+>- Examples: ["normal"], ["alolan"], ["mega"], ["gmax"], ["gunslinger","mega_x"]
 
 >### level - _int_ - (Optional) - Default: 25
 >- The Level of the Pokemon when it is spawned by the Cobblemon Trial Spawner.
