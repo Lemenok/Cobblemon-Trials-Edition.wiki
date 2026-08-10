@@ -40,9 +40,10 @@ Structure files are the main files of the configuration. They contain the Struct
           "isUncatchable": true,
           "mustBeDefeatedInBattle": true,
           "isAggressive": false,
+          "isAlwaysAlpha": false,
           "aspects": "mini-boss",
           "spawnablePokemonStats": {
-               "form": "normal",
+               "form": ["normal"],
                "level": 20,
                "gender": "male",
                "nature": "adamant",
@@ -63,9 +64,10 @@ Structure files are the main files of the configuration. They contain the Struct
           "isUncatchable": true,
           "mustBeDefeatedInBattle": true,
           "isAggressive": false,
+          "isAlwaysAlpha": false,
           "aspects": "mini-boss",
           "spawnablePokemonStats": {
-               "form": "normal",
+               "form": ["normal"],
                "level": 40,
                "gender": "male",
                "nature": "adamant",
