@@ -401,7 +401,7 @@ Lets make Gyrados more intimidating though and give it a higher level, a nature,
               "defaultEVs": [0,252,0,0,4,252],
               "defaultIVs": [31,31,31,31,31,31],
               "ability": "intimidate",
-              "form": "mega",
+              "form": ["mega"],
               "isShiny": true
           }
         }]
