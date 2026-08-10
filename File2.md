@@ -426,7 +426,8 @@ Looks like it worked!
 ***
 
 Just incase your zip didnt work, or you want this file for yourself, here is the finished datapack:
-[Cobblemon Trials Edition - Tutorial.zip](https://github.com/user-attachments/files/30772450/Cobblemon.Trials.Edition.-.Tutorial.zip)
+[Cobblemon Trials Edition - Tutorial.zip](https://github.com/user-attachments/files/30885340/Cobblemon.Trials.Edition.-.Tutorial.zip)
+
 
 ## Final Note
 Thanks for following through this tutorial! Feel free to checkout the other pages for more details on all of the fields and values you can change in this mod. You can add multiple pokemon per spawn instance, different pokemon forms, and many more other features. Feel free to let me know if you want any more tutorials or if I can expand this one further!
