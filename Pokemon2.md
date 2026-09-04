@@ -35,7 +35,7 @@ Keep in mind that "Random" also only applies to the Spawner, not the Pokemon wit
                "defaultEVs": [0,0,0,10,0,20],
                "defaultIVs": [0,0,0,0,0,31],
                "ability": "flashfire",
-               "moves": "flamecharge","lavaplume",
+               "moves": ["flamecharge","lavaplume"],
                "heldItem": "minecraft:blaze_powder"
                "dynaMaxLevel": 0,
                "teraType": "bug",
