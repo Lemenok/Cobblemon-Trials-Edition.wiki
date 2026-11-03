@@ -1,11 +1,12 @@
 Structure files are the main files of the configuration. They contain the Structure Id, Spawner's information, and Pokemon information assigned to that Spawner. Loot tables are linked in this file by using the name of the json file in the "loot_table" folder.
 
 ### Changes in the v3.0 structures are as follows:
-- **variant** - determines which spawner texture is used when replacing a block/spawner. Defaults to the Default Texture.
-- **Waves** & **OminousWaves** - is a new Wave mode for Spawners, allowing for wave based challenges and number of pokemon for the spawners.
-- **mobsInWave** - determine how many pokemon spawn before the wave is complete. Defaults to 4.
-- **mobesInWaveAddedPerPlayer** - how many pokemon are added in addition to a wave per player. Defaults to 1.
-- **pokemonToSpawn** - which pokemon to spawn within a wave based on weight.
+- **variant** - Determines which spawner texture is used when replacing a block/spawner. Defaults to the Default Texture.
+- **pokemonSpawns** - Is a required class that wraps all Pokemon Spawn lists. it is required.
+- **listOfPokemonWaves** & **listOfOminousPokemonWaves** - Is a new Wave mode for Spawners, allowing for wave based challenges and number of pokemon for the spawners.
+- **pokemonInWave** - Determine how many pokemon spawn before the wave is complete. Defaults to 4.
+- **pokemonInWaveAddedPerPlayer** - How many pokemon are added in addition to a wave per player. Defaults to 1.
+- **pokemonToSpawn** - Which pokemon to spawn within a wave based on weight.
 
 ***
 
@@ -36,7 +37,7 @@ Structure files are the main files of the configuration. They contain the Struct
       "ominousLootTables": ["cobblemontrialsedition:ominous-fortress"],
       "ominousSpawnerAttacksEnabled": false,
       "doPokemonSpawnedGlow": true,
-      "spawns": {
+      "pokemonSpawns": {
         "isWaveMode": false,
         "listOfPokemonToSpawn": [
           {
@@ -90,10 +91,10 @@ Structure files are the main files of the configuration. They contain the Struct
             }
           }
         ],
-        "waves": [
+        "listOfPokemonWaves": [
           {
-            "mobsInWave": 4,
-            "mobsInWaveAddedPerPlayer": 1,
+            "pokemonInWave": 4,
+            "pokemonInWaveAddedPerPlayer": 1,
             "pokemonToSpawn": [
               {
                 "species": "charcadet",
@@ -122,8 +123,8 @@ Structure files are the main files of the configuration. They contain the Struct
             ]
           },
           {
-            "mobsInWave": 1,
-            "mobsInWaveAddedPerPlayer": 1,
+            "pokemonInWave": 1,
+            "pokemonInWaveAddedPerPlayer": 1,
             "pokemonToSpawn": [
               {
                 "species": "armarouge",
@@ -152,10 +153,10 @@ Structure files are the main files of the configuration. They contain the Struct
             ]
           }
         ],
-        "ominousWaves": [
+        "listOfOminousPokemonWaves": [
           {
-            "mobsInWave": 4,
-            "mobsInWaveAddedPerPlayer": 1,
+            "pokemonInWave": 4,
+            "pokemonInWaveAddedPerPlayer": 1,
             "pokemonToSpawn": [
               {
                 "species": "charcadet",
@@ -184,8 +185,8 @@ Structure files are the main files of the configuration. They contain the Struct
             ]
           },
           {
-            "mobsInWave": 1,
-            "mobsInWaveAddedPerPlayer": 1,
+            "pokemonInWave": 1,
+            "pokemonInWaveAddedPerPlayer": 1,
             "pokemonToSpawn": [
               {
                 "species": "armarouge",
@@ -262,7 +263,7 @@ Structure files are the main files of the configuration. They contain the Struct
       "spawns": {
         "listOfPokemonToSpawn": [{"species": "charcadet"}],
         "listOfOminousPokemonToSpawn": [{"species": "armarouge"}],
-        "waves": [
+        "listOfPokemonWaves": [
           {
             "pokemonToSpawn": [{"species": "charcadet"}]
           },
@@ -270,7 +271,7 @@ Structure files are the main files of the configuration. They contain the Struct
             "pokemonToSpawn": [{"species": "armarouge"}]
           }
         ],
-        "ominousWaves": [
+        "listOfOminousPokemonWaves": [
           {
             "pokemonToSpawn": [{"species": "charcadet"}]
           },
@@ -364,7 +365,7 @@ Structure files are the main files of the configuration. They contain the Struct
 >### doPokemonSpawnedGlow - _boolean_ - (Optional) - Default: true
 >- This determines if Spawned Pokemon from Cobblemon Trial Spawners are glowing.
 
->### spawns - _single Class_ - (Required)
+>### pokemonSpawns - _single Class_ - (Required)
 >- This is the class that contains the list of pokemon to spawn and waves. It is required.
 
 >### listOfPokemonToSpawn - _list of pokemonProperties_ - (Optional)
@@ -375,10 +376,10 @@ Structure files are the main files of the configuration. They contain the Struct
 >- This is a list of Pokemon that will be spawned by the Cobblemon Trial Spawner when it is Ominous.
 >- Please see the Pokemon Page for a more detailed breakdown.
 
->### waves- _list of waveDefinitions_ - (Optional)
+>### listOfPokemonWaves - _list of PokemonWaveDefinition_ - (Optional)
 >- This is a list of Pokemon waves that will be spawned by the Cobblemon Trial Spawner.
 >- Please see the Pokemon Page for a more detailed breakdown.
 
->### ominousWaves - _list of waveDefinition_ - (Optional)
+>### listOfOminousPokemonWaves - _list of PokemonWaveDefinition_ - (Optional)
 >- This is a list of Pokemon waves that will be spawned by the Cobblemon Trial Spawner when it is Ominous.
 >- Please see the Pokemon Page for a more detailed breakdown.
