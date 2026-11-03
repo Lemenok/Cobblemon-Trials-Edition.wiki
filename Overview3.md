@@ -6,7 +6,7 @@ You can download a default datapack to modify from these links:
 - Modrinth: https://modrinth.com/datapack/cobblemon-trials-edition-default-datapack
 - Curseforge: https://www.curseforge.com/minecraft/data-packs/cobblemon-trials-edition-default-datapack
 
-### Changes in the v2.0 structures are as follows:
+### Changes as of v2.0+ structures are as follows:
 - Removed the "Features" folder and the file within, as features are now rolled into the "structures" folder.
 
 For a Datapack, the folder structure is as follows:
