@@ -133,7 +133,7 @@ If you want to or are working with regular mob spawners. It is a good idea to ei
              "species": "charcadet"
          }],
          "listOfOminousPokemonToSpawn": [{
-          "species": "armarouge"
+             "species": "armarouge"
          }]
       }
     }
