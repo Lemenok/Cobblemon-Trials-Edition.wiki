@@ -13,6 +13,7 @@
 - **Datapacks & Items v3.0+**
   - [Overview](Overview3)
   - [Items](Items)
+  - [Editing Spawners](Spawners)
   - [Creating a Structure File](File3)
   - [Structures](Structures3)
   - [Pokemon](Pokemon3)
