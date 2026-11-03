@@ -63,13 +63,15 @@ Now that the file is created, we can start to fill it out. We will go simple wit
       "mobEntitiesInSpawnerToReplace": ["minecraft:blaze"],
       "lootTables": ["cobblemontrialsedition:fortress"],
       "ominousLootTables": ["cobblemontrialsedition:ominous-fortress"],
-      "listOfPokemonToSpawn": [{
+      "spawns": {
+        "listOfPokemonToSpawn": [{
           "species": "charcadet"
         }],
-      "listOfOminousPokemonToSpawn": [
+        "listOfOminousPokemonToSpawn": [
         {
           "species": "armarouge"
         }]
+      }
     }
   ]
 }
@@ -96,13 +98,14 @@ For a quick explanation:
       "mobEntitiesInSpawnerToReplace": ["minecraft:drowned"],
       "lootTables": ["cobblemontrialsedition:fortress"],
       "ominousLootTables": ["cobblemontrialsedition:ominous-fortress"],
-      "listOfPokemonToSpawn": [{
-          "species": "charcadet"
-        }],
-      "listOfOminousPokemonToSpawn": [
-        {
-          "species": "armarouge"
-        }]
+      "spawns": {
+         "listOfPokemonToSpawn": [{
+             "species": "charcadet"
+         }],
+         "listOfOminousPokemonToSpawn": [{
+             "species": "armarouge"
+         }]
+      }
     }
   ]
 }
@@ -125,12 +128,14 @@ If you want to or are working with regular mob spawners. It is a good idea to ei
       "mobEntitiesInSpawnerToReplace": ["minecraft:drowned"],
       "lootTables": [],
       "ominousLootTables": [],
-      "listOfPokemonToSpawn": [{
-          "species": "charcadet"
-        }],
-      "listOfOminousPokemonToSpawn": [{
+      "spawns": {
+         "listOfPokemonToSpawn": [{
+             "species": "charcadet"
+         }],
+         "listOfOminousPokemonToSpawn": [{
           "species": "armarouge"
-        }]
+         }]
+      }
     }
   ]
 }
@@ -159,38 +164,40 @@ Thats actually it! Our first Spawner and Pokemon are now setup. So lets do the o
       "mobEntitiesInSpawnerToReplace": ["minecraft:drowned"],
       "lootTables": [],
       "ominousLootTables": [],
-      "listOfPokemonToSpawn": [{
-          "species": "tentacool",
-          "spawnablePokemonStats": {
-              "level": 30
-          }
-        }],
-      "listOfOminousPokemonToSpawn": [
-        {
-          "species": "tentacruel",
-          "spawnablePokemonStats": {
-              "level": 60
-          }
+      "spawns": {
+         "listOfPokemonToSpawn": [{
+             "species": "tentacool",
+             "spawnablePokemonStats": {
+                 "level": 30
+             }
+         }],
+         "listOfOminousPokemonToSpawn": [{
+             "species": "tentacruel",
+             "spawnablePokemonStats": {
+                 "level": 60
+             }
         }]
+      }
     },
     {
       "blockTypesToReplace": ["minecraft:trial_spawner"],
       "mobEntitiesInSpawnerToReplace": ["minecraft:drowned"],
       "lootTables": [],
       "ominousLootTables": [],
-      "listOfPokemonToSpawn": [{
-          "species": "tentacool",
-          "spawnablePokemonStats": {
-              "level": 30
-          }
-        }],
-      "listOfOminousPokemonToSpawn": [
-        {
-          "species": "tentacruel",
-          "spawnablePokemonStats": {
-              "level": 60
-          }
-        }]
+      "spawns": {
+         "listOfPokemonToSpawn": [{
+             "species": "tentacool",
+             "spawnablePokemonStats": {
+                 "level": 30
+             }
+         }],
+         "listOfOminousPokemonToSpawn": [{
+             "species": "tentacruel",
+             "spawnablePokemonStats": {
+                 "level": 60
+             }
+         }]
+      }
     }
   ]
 }
@@ -212,38 +219,40 @@ Guardians are a bit more aggressive then Drowned. So I think the Carvanha line w
       "mobEntitiesInSpawnerToReplace": ["minecraft:drowned"],
       "lootTables": [],
       "ominousLootTables": [],
-      "listOfPokemonToSpawn": [{
-          "species": "tentacool",
-          "spawnablePokemonStats": {
-              "level": 30
-          }
-        }],
-      "listOfOminousPokemonToSpawn": [
-        {
-          "species": "tentacruel",
-          "spawnablePokemonStats": {
-              "level": 60
-          }
-        }]
+      "spawns": {
+         "listOfPokemonToSpawn": [{
+             "species": "tentacool",
+             "spawnablePokemonStats": {
+                 "level": 30
+             }
+         }],
+         "listOfOminousPokemonToSpawn": [{
+             "species": "tentacruel",
+             "spawnablePokemonStats": {
+                 "level": 60
+             }
+         }]
+      }
     },
     {
       "blockTypesToReplace": ["minecraft:trial_spawner"],
       "mobEntitiesInSpawnerToReplace": ["minecraft:guardian"],
       "lootTables": [],
       "ominousLootTables": [],
-      "listOfPokemonToSpawn": [{
-          "species": "carvanha",
-          "spawnablePokemonStats": {
-              "level": 30
-          }
-        }],
-      "listOfOminousPokemonToSpawn": [
-        {
-          "species": "sharpedo",
-          "spawnablePokemonStats": {
-              "level": 60
-          }
-        }]
+      "spawns": {
+         "listOfPokemonToSpawn": [{
+             "species": "carvanha",
+             "spawnablePokemonStats": {
+                 "level": 30
+             }
+         }],
+         "listOfOminousPokemonToSpawn": [{
+             "species": "sharpedo",
+             "spawnablePokemonStats": {
+                 "level": 60
+             }
+         }]
+      }
     }
   ]
 }
@@ -267,38 +276,40 @@ To restrict the spawns were going to need to add a few new fields to the Spawner
       "mobEntitiesInSpawnerToReplace": ["minecraft:drowned"],
       "lootTables": [],
       "ominousLootTables": [],
-      "listOfPokemonToSpawn": [{
-          "species": "tentacool",
-          "spawnablePokemonStats": {
-              "level": 30
-          }
-        }],
-      "listOfOminousPokemonToSpawn": [
-        {
-          "species": "tentacruel",
-          "spawnablePokemonStats": {
-              "level": 60
-          }
-        }]
+      "spawns": {
+         "listOfPokemonToSpawn": [{
+             "species": "tentacool",
+             "spawnablePokemonStats": {
+                 "level": 30
+             }
+         }],
+         "listOfOminousPokemonToSpawn": [{
+             "species": "tentacruel",
+             "spawnablePokemonStats": {
+                 "level": 60
+             }
+         }]
+      }
     },
     {
       "blockTypesToReplace": ["minecraft:trial_spawner"],
       "mobEntitiesInSpawnerToReplace": ["minecraft:guardian"],
       "lootTables": [],
       "ominousLootTables": [],
-      "listOfPokemonToSpawn": [{
-          "species": "carvanha",
-          "spawnablePokemonStats": {
-              "level": 30
-          }
-        }],
-      "listOfOminousPokemonToSpawn": [
-        {
-          "species": "sharpedo",
-          "spawnablePokemonStats": {
-              "level": 60
-          }
-        }]
+      "spawns": {
+         "listOfPokemonToSpawn": [{
+             "species": "carvanha",
+             "spawnablePokemonStats": {
+                 "level": 30
+             }
+         }],
+         "listOfOminousPokemonToSpawn": [{
+             "species": "sharpedo",
+             "spawnablePokemonStats": {
+                 "level": 60
+             }
+         }]
+      }
     },
     {
       "blockTypesToReplace": ["minecraft:trial_spawner"],
@@ -307,19 +318,20 @@ To restrict the spawns were going to need to add a few new fields to the Spawner
       "totalNumberOfPokemonPerTrial": 1,
       "lootTables": [],
       "ominousLootTables": [],
-      "listOfPokemonToSpawn": [{
-          "species": "gyarados",
-          "spawnablePokemonStats": {
-              "level": 30
-          }
-        }],
-      "listOfOminousPokemonToSpawn": [
-        {
-          "species": "gyarados",
-          "spawnablePokemonStats": {
-              "level": 60
-          }
-        }]
+      "spawns": {
+         "listOfPokemonToSpawn": [{
+             "species": "gyarados",
+             "spawnablePokemonStats": {
+                 "level": 30
+             }
+         }],
+         "listOfOminousPokemonToSpawn": [{
+             "species": "gyarados",
+             "spawnablePokemonStats": {
+                 "level": 60
+             }
+         }]
+      }
     }
   ]
 }
@@ -341,38 +353,40 @@ Lets make Gyrados more intimidating though and give it a higher level, a nature,
       "mobEntitiesInSpawnerToReplace": ["minecraft:drowned"],
       "lootTables": [],
       "ominousLootTables": [],
-      "listOfPokemonToSpawn": [{
-          "species": "tentacool",
-          "spawnablePokemonStats": {
-              "level": 30
-          }
-        }],
-      "listOfOminousPokemonToSpawn": [
-        {
-          "species": "tentacruel",
-          "spawnablePokemonStats": {
-              "level": 60
-          }
-        }]
+      "spawns": {
+         "listOfPokemonToSpawn": [{
+             "species": "tentacool",
+             "spawnablePokemonStats": {
+                 "level": 30
+             }
+         }],
+         "listOfOminousPokemonToSpawn": [{
+             "species": "tentacruel",
+             "spawnablePokemonStats": {
+                 "level": 60
+             }
+         }]
+      }
     },
     {
       "blockTypesToReplace": ["minecraft:trial_spawner"],
       "mobEntitiesInSpawnerToReplace": ["minecraft:guardian"],
       "lootTables": [],
       "ominousLootTables": [],
-      "listOfPokemonToSpawn": [{
-          "species": "carvanha",
-          "spawnablePokemonStats": {
-              "level": 30
-          }
-        }],
-      "listOfOminousPokemonToSpawn": [
-        {
-          "species": "sharpedo",
-          "spawnablePokemonStats": {
-              "level": 60
-          }
-        }]
+      "spawns": {
+          "listOfPokemonToSpawn": [{
+             "species": "carvanha",
+             "spawnablePokemonStats": {
+                 "level": 30
+             }
+          }],
+          "listOfOminousPokemonToSpawn": [{
+             "species": "sharpedo",
+             "spawnablePokemonStats": {
+                 "level": 60
+             }
+          }]
+      }
     },
     {
       "blockTypesToReplace": ["minecraft:trial_spawner"],
@@ -381,30 +395,31 @@ Lets make Gyrados more intimidating though and give it a higher level, a nature,
       "totalNumberOfPokemonPerTrial": 1,
       "lootTables": [],
       "ominousLootTables": [],
-      "listOfPokemonToSpawn": [{
-          "species": "gyarados",
-          "spawnablePokemonStats": {
-              "level": 50,
-              "nature": "adamant",
-              "defaultEVs": [0,252,0,0,4,252],
-              "defaultIVs": [31,31,31,31,31,31],
-              "ability": "intimidate",
-              "isShiny": true
-          }
-        }],
-      "listOfOminousPokemonToSpawn": [
-        {
-          "species": "gyarados",
-          "spawnablePokemonStats": {
-              "level": 80,
-              "nature": "adamant",
-              "defaultEVs": [0,252,0,0,4,252],
-              "defaultIVs": [31,31,31,31,31,31],
-              "ability": "intimidate",
-              "form": ["mega"],
-              "isShiny": true
-          }
-        }]
+      "spawns": {
+         "listOfPokemonToSpawn": [{
+             "species": "gyarados",
+             "spawnablePokemonStats": {
+                 "level": 50,
+                 "nature": "adamant",
+                 "defaultEVs": [0,252,0,0,4,252],
+                 "defaultIVs": [31,31,31,31,31,31],
+                 "ability": "intimidate",
+                 "isShiny": true
+             }
+         }],
+         "listOfOminousPokemonToSpawn": [{
+             "species": "gyarados",
+             "spawnablePokemonStats": {
+                 "level": 80,
+                 "nature": "adamant",
+                 "defaultEVs": [0,252,0,0,4,252],
+                 "defaultIVs": [31,31,31,31,31,31],
+                 "ability": "intimidate",
+                 "form": ["mega"],
+                 "isShiny": true
+             }
+         }]
+      }
     }
   ]
 }
