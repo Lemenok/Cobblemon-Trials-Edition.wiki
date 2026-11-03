@@ -2,15 +2,15 @@ Structure files are the main files of the configuration. They contain the Struct
 
 ### Changes in the v3.0 structures are as follows:
 - **variant** - Determines which spawner texture is used when replacing a block/spawner. Defaults to the Default Texture.
-- **pokemonSpawns** - Is a required class that wraps all Pokemon Spawn lists. it is required.
 - **listOfPokemonWaves** & **listOfOminousPokemonWaves** - Is a new Wave mode for Spawners, allowing for wave based challenges and number of pokemon for the spawners.
+- **pokemonSpawns** - Is a required class that wraps all Pokemon Spawn lists. it is required.
 - **pokemonInWave** - Determine how many pokemon spawn before the wave is complete. Defaults to 4.
 - **pokemonInWaveAddedPerPlayer** - How many pokemon are added in addition to a wave per player. Defaults to 1.
 - **pokemonToSpawn** - Which pokemon to spawn within a wave based on weight.
 
 ***
 
->Here is a example JSON file for a Structure with all fields (Please note that you would never use both waves and lists for spawning):
+>Here is a example JSON file for a Structure with all fields (Please note that you would never use both waves and lists for spawning and this is an example):
 <details>
   <summary> Click To Expand: </summary>
 
@@ -247,7 +247,7 @@ Structure files are the main files of the configuration. They contain the Struct
 
 </details>
 
->Here is the same example file with the minimum required fields:
+>Here is the same example file with the minimum required fields (Please note that you would never use both waves and lists for spawning and this is an example):
 <details>
   <summary> Click to Expand: </summary>
 
@@ -383,3 +383,12 @@ Structure files are the main files of the configuration. They contain the Struct
 >### listOfOminousPokemonWaves - _list of PokemonWaveDefinition_ - (Optional)
 >- This is a list of Pokemon waves that will be spawned by the Cobblemon Trial Spawner when it is Ominous.
 >- Please see the Pokemon Page for a more detailed breakdown.
+
+>### pokemonInWave - _int_ - (Optional)
+>- The total number of pokemon that will spawn in this wave. Defaults to 4.
+
+>### pokemonInWaveAddedPerPlayer - _int_ - (Optional)
+>- The total number of pokemon added per player that will spawn in this wave. Defaults to 1.
+
+>### pokemonToSpawn - _list of pokemonProperties_ - (Optional)
+>- This is a weighted list of Pokemon that will  be spawned within the wave by the Cobblemon Trial Spawner.
