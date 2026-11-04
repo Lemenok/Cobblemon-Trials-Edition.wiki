@@ -1,5 +1,9 @@
 Overview v3.0
 =======
+As of the 3.0 Creator Update, the mod has added the ability to edit spawners directly for creators and map makers. So additional sections have been added on the right side (Items and Spawners) 
+
+Below is the setup for datapack structure for datapack users.
+
 The idea for this structure is to allow modpack makers and players to modify and add any structure they like to the pool with their own custom loot tables. Spawner replacement can essentially be filtered by Structure, Spawner Type, and Entity in the original spawner.
 
 You can download a default datapack to modify from these links:
