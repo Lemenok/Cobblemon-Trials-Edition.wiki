@@ -27,13 +27,14 @@ I have broken down each screen below and what each field does.
 > - Manage the weight and number of loot tables for either normal or ominous mode.
 > - You can add as many loot tables as you want. It will pull from any loot tables and cobblemon trials edition loot tables. Auto complete can help you find the loot tables your looking for.
 > - The weight can help you determine how often you want that table to eject.
-<img width="1250" height="700" alt="spawnermenuloot" src="https://github.com/user-attachments/assets/0ed0b111-7fc4-4e67-b27a-e12ea90d32fa" />
+<img width="750" height="415" alt="spawnermenuloot" src="https://github.com/user-attachments/assets/63232ffe-79fd-4cdc-bc79-3569d51b0f54" />
+
 
 ***
 
 >### Roster of Pokemon / Ominous Screens
 > - You can add and Edit Pokemon from this screen. You can change the Species, Level, Forms and Weight that they will spawn at. There are tabs for either normal or ominous. You can click Edit to get more detailed changes for Pokemon (See Editing Pokemon Screen below)
-<img width="1250" height="700" alt="spawnermenupokemonroster" src="https://github.com/user-attachments/assets/8b9be29a-60e4-40c8-9eed-dfd210cb69f2" />
+<img width="750" height="415" alt="spawnermenupokemonroster" src="https://github.com/user-attachments/assets/8b9be29a-60e4-40c8-9eed-dfd210cb69f2" />
 
 ***
 
@@ -41,7 +42,7 @@ I have broken down each screen below and what each field does.
 > - When in wave mode you can add waves to either Normal or Ominous mode.
 > - Each wave can have its own maximum number of pokemon as well as amount added per player.
 > - Pokemon within a wave are then randomly chosen depending on weight, but you can also edit their species, level, Forms, and weight right away.
-<img width="1250" height="700" alt="spawnermenupokemonwaves" src="https://github.com/user-attachments/assets/a001e6e4-a1b0-4fdd-ab02-a766b423cb87" />
+<img width="750" height="415" alt="spawnermenupokemonwaves" src="https://github.com/user-attachments/assets/a001e6e4-a1b0-4fdd-ab02-a766b423cb87" />
 
 ***
 
