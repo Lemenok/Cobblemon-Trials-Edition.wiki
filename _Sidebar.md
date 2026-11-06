@@ -19,3 +19,4 @@
   - [Structures](Structures3)
   - [Pokemon](Pokemon3)
   - [LootTables](LootTables)
+  - [FAQ](FAQ)
