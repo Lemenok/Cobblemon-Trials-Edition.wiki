@@ -12,14 +12,14 @@ I have broken down each screen below and what each field does.
 > - **Spawner Cooldown** - How long in ticks the spawner will be on cooldown before becoming active again. (20 ticks = 1 second)
 > - **Player Detect Range** - Maximum distance in blocks for players to join the battle.
 > - **Spawn Range** - Maximum distance in blocks that pokemon can spawn.
-> - **Max Simultaneous** - The amount of spawned pokemon from this spawner that are allowed to exist simultaneously.
+> - **Max Simultaneous Pokemon** - The amount of spawned pokemon from this spawner that are allowed to exist simultaneously.
 > - **Max Sim. Added/Player** - Amount of simultaneous pokemon added for each additional player.
-> - **Total Per Trial** - Total amount of pokemon spawned before cooldown for a single player.
+> - **Total Pokemon Per Trial** - Total amount of pokemon spawned before cooldown for a single player.
 > - **Total Added/Player** - Amount of total pokemon added for each additional player.
-> - **Ominous Attacks** - Whether the spawner in ominous mode drops potions attacking players and buffing spawned pokemon
+> - **Ominous Spawner Attacks** - Whether the spawner in ominous mode drops potions attacking players and buffing spawned pokemon
 > - **Spawned Pokemon Glow** - If Pokemon spawned by this spawner are glowing.
 > - **Wave Mode Enabled** - If the Spawner is set to wave mode. Wave mode will change the Roster tabs to be Wave Tabs
-<img width="750" height="700" alt="spawnermenu1" src="https://github.com/user-attachments/assets/69f9c4c2-ab7f-452c-bd2c-a024f3085d76" />
+<img width="750" height="700" alt="spawnermenu1" src="https://github.com/user-attachments/assets/71f376d5-45db-4fe5-a086-b74f86b38b65" />
 
 ***
 
@@ -52,7 +52,7 @@ I have broken down each screen below and what each field does.
 > - **Weight** - The Weighted chance the pokemon will spawn compared to other pokemon.
 > - **Scale** - How big the pokemon will spawn as.
 > - **Uncatchable** - If the Spawned Pokemon can even be caught.
-> - **Must Defeat** - If the Pokemon must be defeated in battle.
+> - **Defeat in Battle** - If the Pokemon must be defeated in battle.
 > - **Aggressive** - If the Pokemon spawned will be aggressive towards players if Fight or Flight is installed and ALLOW_SPAWNED_POKEMON_TO_BE_AGGRESSIVE is set to true in the config.
 > - **Always Alpha** - If the Spawned Pokemon will always spawn an alpha.
 > - **Aspects** - If the Pokemon spawned will have unique aspects to it. Typically used for quests or other integrations.
@@ -61,10 +61,13 @@ Examples: "mini-boss", "netherfortress", "anything really."
 > - **Shiny** - If the Pokemon is always shiny.
 > - **Gender** - What Gender the Pokemon is set to, Male, Female, or Genderless.
 > - **Nature** - What Nature the Pokemon will spawn with.
+> - **Default EVs** - The default EVs for Pokemon spawned. It must either be empty, or have 6 values. Otherwise the values will be ignored, Each value must be between 0 and 252, with the total not exceeding more then 510 cumulatively. The order is HP, Attack, Defense, Sp Atk, Sp Def, Speed. Examples: [252,100,0,0,0,158], [], [0,10,0,0,40,0]
+> - **Default IVs** - The default IVs for Pokemon spawned. It must either be empty, or have 6 values. Otherwise the values will be ignored. Each value must be between 0 and 31. The order is HP, Attack, Defense, Sp Atk, Sp Def, Speed. Examples: [31,31,31,31,31,31], [], [0,10,0,0,15,0]
 > - **Ability** - The ability the pokemon will spawn with.
 > - **Held Item** - What Held item a pokemon will spawn with. Examples: "minecraft:stick", "cobblemon:potion" (Keep in mind Pokemon when defeated will drop this item)
 > - **Forms** - The list of forms for the Pokemon, this is used to set a Pokemon to a regional variant, mega, or gmax form. Examples: ["normal"], ["alolan"], ["mega"], ["gmax"], ["gunslinger","mega_x"]
 > - **Tera Type** - The Tera Type of the Pokemon will have when it is spawned. Example: "fire", "electric", "stellar"
 > - **DynaMax Lvl** - The level of Dynamax the Pokemon will have when it is spawned. Its range is between 0 and 10. Any value higher will cap at 10.
 > - **Moves** - default moves that will be set for the pokemon spawned regardless of level or if the pokemon actually can learn the move. Examples: "triattack", "shadowball"
-<img width="750" height="500" alt="spawnermenupokemonedit" src="https://github.com/user-attachments/assets/ea90db9c-2acd-436a-b07e-e8d6806c87d3" />
+<img width="600" height="500" alt="spawnermenupokemonedit" src="https://github.com/user-attachments/assets/67af3e2b-766b-4837-8b19-ce46d29f8e53" />
+
